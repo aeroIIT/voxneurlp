@@ -69,3 +69,6 @@ netlify deploy --prod
 ```
 
 The `.netlify` folder is git-ignored and stores your local site link. See the [Netlify Next.js docs](https://docs.netlify.com/frameworks/next-js/overview/) for advanced configuration.
+
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/7a08a635-fa39-42cb-9187-1366cd54060b/deploy-status)](https://app.netlify.com/projects/voxneur/deploys)
