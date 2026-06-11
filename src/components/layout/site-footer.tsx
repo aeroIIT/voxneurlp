@@ -43,7 +43,7 @@ export function SiteFooter() {
                 <PhoneCall className="h-4 w-4" />
               </div>
               <span className="text-lg font-semibold tracking-tight">
-                Tecknovate
+                Voxneur
               </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm text-muted-foreground">
@@ -71,7 +71,7 @@ export function SiteFooter() {
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 sm:flex-row">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Tecknovate Solutions Co., Ltd. All rights reserved.
+            © {new Date().getFullYear()} Voxneur Solutions Co., Ltd. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-muted-foreground">
             <Link href="#" className="hover:text-foreground">Privacy</Link>

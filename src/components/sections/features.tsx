@@ -28,7 +28,7 @@ export function Features() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mx-auto mb-16 max-w-2xl text-center">
           <Badge variant="outline" className="mb-3 rounded-full">
-            Why Tecknovate
+            Why Voxneur
           </Badge>
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl">
             Built on three uncompromising pillars

@@ -46,7 +46,7 @@ export function SiteHeader() {
             <PhoneCall className="h-4 w-4" />
           </div>
           <span className="text-lg font-semibold tracking-tight">
-            Tecknovate
+            Voxneur
           </span>
         </Link>
 
@@ -90,7 +90,7 @@ export function SiteHeader() {
           />
           <SheetContent side="right" className="w-72">
             <SheetHeader>
-              <SheetTitle>Tecknovate</SheetTitle>
+              <SheetTitle>Voxneur</SheetTitle>
             </SheetHeader>
             <nav className="mt-6 flex flex-col gap-1 px-4">
               {nav.map((item) => (

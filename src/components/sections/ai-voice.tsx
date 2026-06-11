@@ -38,7 +38,7 @@ const useCases = [
 ];
 
 const demoScript: Turn[] = [
-  { role: "agent", text: "Hi, this is Aria from Tecknovate. Is now a good time?", t: "00:02" },
+  { role: "agent", text: "Hi, this is Aria from Voxneur. Is now a good time?", t: "00:02" },
   { role: "caller", text: "Sure, what's this about?", t: "00:05" },
   { role: "agent", text: "We help teams cut voice and SMS bills by over 70% with SIP trunking. Are you using a PBX today?", t: "00:08" },
   { role: "caller", text: "Yes, we're on a legacy 3CX setup.", t: "00:14" },

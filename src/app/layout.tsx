@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Tecknovate — Voice, SMS & AI Calling Infrastructure",
+  title: "Voxneur — Voice, SMS & AI Calling Infrastructure",
   description:
     "Save more than 70% on voice and SMS bills. SIP trunking, DID numbers, SMS APIs, and AI voice calling agents — built on a premium global network.",
 };
