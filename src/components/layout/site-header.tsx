@@ -1,119 +1,48 @@
-"use client";
-
-import * as React from "react";
 import Link from "next/link";
-import { Menu, PhoneCall } from "lucide-react";
-import { Button, buttonVariants } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
 
 const nav = [
-  { label: "Home", href: "#home" },
   { label: "Products", href: "#products" },
   { label: "AI Voice", href: "#ai-voice" },
   { label: "Why us", href: "#features" },
   { label: "Partners", href: "#partners" },
-  { label: "Contact", href: "#contact" },
 ];
 
 export function SiteHeader() {
-  const [scrolled, setScrolled] = React.useState(false);
-
-  React.useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   return (
-    <header
-      className={`sticky top-0 z-50 w-full transition-all ${
-        scrolled
-          ? "border-b border-border/60 bg-background/80 backdrop-blur-md"
-          : "border-b border-transparent"
-      }`}
-    >
-      <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
-        <Link href="#home" className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <PhoneCall className="h-4 w-4" />
-          </div>
-          <span className="text-lg font-semibold tracking-tight">
-            Voxneur
-          </span>
+    <div className="pointer-events-none fixed left-1/2 top-6 z-50 w-[95%] max-w-5xl -translate-x-1/2">
+      <nav className="pointer-events-auto flex items-center justify-between rounded-full border border-black/10 bg-transparent px-5 py-2 backdrop-blur">
+        <Link
+          href="#home"
+          className="font-instrument text-[28px] tracking-tight text-[#1a1a1a]"
+        >
+          Voxneur
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-10 md:flex">
           {nav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+              className="font-sans text-[14px] text-[#1a1a1a] transition-opacity hover:opacity-60"
             >
               {item.label}
             </Link>
           ))}
-        </nav>
-
-        <div className="hidden items-center gap-2 md:flex">
-          <Link
-            href="#contact"
-            className={cn(buttonVariants({ variant: "ghost", size: "sm" }))}
-          >
-            Sign in
-          </Link>
-          <a
-            href="https://app.voxneur.ai"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={cn(buttonVariants({ size: "sm" }))}
-          >
-            Get started
-          </a>
         </div>
 
-        <Sheet>
-          <SheetTrigger
-            render={
-              <Button variant="ghost" size="icon" className="md:hidden">
-                <Menu className="h-5 w-5" />
-                <span className="sr-only">Open menu</span>
-              </Button>
-            }
+        <a
+          href="https://app.voxneur.ai"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group relative overflow-hidden rounded-full bg-[#0871E7] px-5 py-2 font-sans text-[14px] text-white shadow-[inset_0_-4px_4px_rgba(255,255,255,0.39)] outline-1 outline-[#0871E7] -outline-offset-1"
+        >
+          <span
+            aria-hidden
+            className="absolute left-[10%] top-[1px] h-4 w-[80%] rounded-[12px] bg-gradient-to-b from-[#DEF0FC] to-transparent transition-transform duration-300 group-hover:scale-x-105"
           />
-          <SheetContent side="right" className="w-72">
-            <SheetHeader>
-              <SheetTitle>Voxneur</SheetTitle>
-            </SheetHeader>
-            <nav className="mt-6 flex flex-col gap-1 px-4">
-              {nav.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                >
-                  {item.label}
-                </Link>
-              ))}
-              <a
-                href="https://app.voxneur.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={cn(buttonVariants(), "mt-4")}
-              >
-                Get started
-              </a>
-            </nav>
-          </SheetContent>
-        </Sheet>
-      </div>
-    </header>
+          <span className="relative">Get started</span>
+        </a>
+      </nav>
+    </div>
   );
 }
